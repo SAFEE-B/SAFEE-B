@@ -9,13 +9,11 @@
   <img src="https://img.shields.io/badge/1,800%2B_contributions_in_2026-0ea5e9?style=for-the-badge" alt="1,800+ contributions in 2026"/>
 </p>
 
-<!-- CONTACT BUTTONS: fill in and uncomment
 <p>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email_me-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://www.linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="YOUR_BOOKING_LINK"><img src="https://img.shields.io/badge/Book_a_free_call-f97316?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a call"/></a>
+  <a href="mailto:safee.bangash@gmail.com?subject=Project%20inquiry%20from%20GitHub"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/safee-a-bangash/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:safee.bangash@gmail.com?subject=Free%2020-min%20call%20request"><img src="https://img.shields.io/badge/Book_a_free_call-f97316?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a free call"/></a>
 </p>
--->
 
 </div>
 
@@ -83,8 +81,8 @@
 
 ### Have a project in mind? Let's talk.
 
-<!-- CONTACT LINE: fill in and uncomment
-**[📧 Email](mailto:YOUR_EMAIL) · [💼 LinkedIn](https://www.linkedin.com/in/YOUR_HANDLE) · [📅 Book a call](YOUR_BOOKING_LINK)**
--->
+**[📧 safee.bangash@gmail.com](mailto:safee.bangash@gmail.com?subject=Project%20inquiry%20from%20GitHub) · [💼 LinkedIn](https://www.linkedin.com/in/safee-a-bangash/)**
+
+<sub>I reply within 24 hours.</sub>
 
 </div>
